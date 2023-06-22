@@ -1,3 +1,5 @@
+// Package vercmp provides comparison between two arbitrary version strings.
+// It uses a modified implementation of the rpmvercmp algorithm used by the RPM package manager.
 package vercmp
 
 import (
