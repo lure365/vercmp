@@ -1,7 +1,6 @@
 package vercmp
 
 import (
-	_ "embed"
 	"strconv"
 	"strings"
 
