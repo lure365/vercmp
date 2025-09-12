@@ -1,9 +1,8 @@
 package vercmp
 
 import (
+	"slices"
 	"testing"
-
-	"golang.org/x/exp/slices"
 )
 
 func TestSepLabel(t *testing.T) {
